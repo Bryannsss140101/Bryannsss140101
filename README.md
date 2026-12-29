@@ -11,9 +11,11 @@
 
 ## About me
 
-I am a Computer Science student at UTEC in Lima, Peru, and a graduate of TECSUP in Game and Simulator Design and Development. I work where computer science, physics, and mathematics meet, and I like to understand things from the inside: how a machine manages memory, how an image reaches the screen, and how a physical phenomenon becomes a model that a computer can run.
+I am a Computer Science student at UTEC and a graduate of TECSUP, where I studied the design and development of video games and simulations. My interest in computer science stemmed from my engagement with video games and simulations, which led me to explore fundamental questions: how a machine manages memory, how an image is formed on a screen, and how a physical phenomenon is translated into a model that a computer can execute.
 
-My goal is to build a strong foundation for advanced engineering and scientific research in computational systems.
+Currently, I work at the intersection of computer science, physics, and mathematics, with a particular focus on scientific computing and computer graphics.
+
+My goal is to build a solid foundation for advanced engineering and scientific research in computational systems.
 
 ## Focus
 
