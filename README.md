@@ -1,54 +1,73 @@
-<h1 align="center">
-  Hi, I'm Bryan 👋
-</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Bryan Ninamango Arroyo, Computer Science student at UTEC" width="100%">
+</picture>
 
-I am a computer science student focused on **low-level systems, graphics programming, simulation, and AI**, working at the intersection of **computer science, physics, and mathematics**.
-My goal is to build a strong foundation for advanced engineering and scientific research in computational systems.
-
----
-
-## ⚙️ Core Technologies
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Bryannsss140101&show_icons=true&theme=dark" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bryannsss140101&layout=compact&theme=dark" height="150"/>
+  <a href="https://bryannsss140101.github.io/Technical-Documentation/">Technical Documentation</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/bryannsss/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://linktr.ee/bryannsss">Contact</a>
 </p>
 
-### `Programming Languages`
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+## About me
 
-### `Web & Application Frameworks`
-![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=Spring&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white)
+I am a Computer Science student at UTEC in Lima, Peru, and a graduate of TECSUP in Game and Simulator Design and Development. I work where computer science, physics, and mathematics meet, and I like to understand things from the inside: how a machine manages memory, how an image reaches the screen, and how a physical phenomenon becomes a model that a computer can run.
 
-### `Databases & Infrastructure`
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+My goal is to build a strong foundation for advanced engineering and scientific research in computational systems.
 
-### `Graphics & Engines`
-![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=for-the-badge&logo=opengl)
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
-![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
-![Godot Engine](https://img.shields.io/badge/GODOT-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine)
-![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white)
-![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)
+## Focus
 
-### `Scientific & Technical Tools`
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
-![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
+- **Low-level systems:** memory management, data structures, and performance in C++
+- **Graphics programming:** rendering, rasterization, and image processing
+- **Simulation:** physical and mathematical models as interactive software
+- **Artificial intelligence:** neural networks, search algorithms, and the mathematics behind them
 
----
+## Skills
 
-## 📚 Technical Documentation
-I document my learning process, research notes, and engineering experiments on my website:
+**Languages**<br>
+![C++](https://img.shields.io/badge/C%2B%2B-24292f?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-24292f?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-24292f?style=flat-square&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-24292f?style=flat-square&logo=dotnet&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-24292f?style=flat-square&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-24292f?style=flat-square&logo=typescript&logoColor=white)
 
-🔗 **https://bryannsss140101.github.io/Technical-Documentation/**
+**Graphics and engines**<br>
+![OpenGL](https://img.shields.io/badge/OpenGL-24292f?style=flat-square&logo=opengl&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-24292f?style=flat-square&logo=opencv&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-24292f?style=flat-square&logo=unity&logoColor=white)
+![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-24292f?style=flat-square&logo=unrealengine&logoColor=white)
+![Godot](https://img.shields.io/badge/Godot-24292f?style=flat-square&logo=godotengine&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-24292f?style=flat-square&logo=blender&logoColor=white)
+
+**Web and data**<br>
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-24292f?style=flat-square&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-24292f?style=flat-square&logo=react&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-24292f?style=flat-square&logo=tailwindcss&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24292f?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-24292f?style=flat-square&logo=docker&logoColor=white)
+
+**Scientific**<br>
+![MATLAB](https://img.shields.io/badge/MATLAB-24292f?style=flat-square)
+![LaTeX](https://img.shields.io/badge/LaTeX-24292f?style=flat-square&logo=latex&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-24292f?style=flat-square&logo=arduino&logoColor=white)
+
+## Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Bryannsss140101&theme=github_dark">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Bryannsss140101&theme=github" alt="Contributions over the last year and public repositories" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Bryannsss140101&theme=github_dark">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Bryannsss140101&theme=github" alt="GitHub statistics" width="49%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Bryannsss140101&theme=github_dark">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Bryannsss140101&theme=github" alt="Most used languages by commit" width="49%">
+  </picture>
+</p>
