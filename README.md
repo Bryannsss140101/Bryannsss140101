@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Bryan Ninamango Arroyo, Computer Science student at UTEC" width="100%">
+  <img src="assets/banner-light.svg" alt="Bryan Ninamango Arroyo: Computer Science · Scientific Computing · Unity Developer. Computer Graphics · Physical and Mathematical Simulation · AI" width="100%">
 </picture>
 
 <p align="center">
