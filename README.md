@@ -4,6 +4,7 @@
 </picture>
 
 <p align="center">
+  <a href="https://github.com/Bryannsss140101/Bryannsss140101.github.io">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://bryannsss140101.github.io/technical-documentation/">Technical Documentation</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/bryannsss/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://linktr.ee/bryannsss">Contact</a>
@@ -19,6 +20,7 @@ Making games led me to the questions I work on now: how a machine manages memory
 
 - **Low-level systems:** memory management, [data structures](https://bryannsss140101.github.io/binary-search-tree/) and performance in C++
 - **Computer graphics:** rendering, [rasterization](https://bryannsss140101.github.io/algorithm-dda/) and [image processing](https://bryannsss140101.github.io/photomosaic/)
+- **Game development:** gameplay systems and tools in Unity, as in this [Resident Evil recreation](https://bryannsss140101.github.io/resident-evil-recreation/)
 - **Simulation:** [physical and mathematical models](https://bryannsss140101.github.io/optical-rainbow/) as interactive software
 - **Artificial intelligence:** [search algorithms](https://bryannsss140101.github.io/tic-tac-toe-minimax/), neural networks and the mathematics behind them
 
