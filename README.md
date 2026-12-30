@@ -60,3 +60,10 @@ Making games led me to the questions I work on now: how a machine manages memory
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
   <img src="assets/activity-light.svg" alt="Contributions over the last year in 3D, repository count, and most used programming languages" width="100%">
 </picture>
+
+<a href="https://bryannsss.vercel.app/">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/portfolio-phone.webp">
+    <img src="assets/portfolio.webp" alt="Portfolio: projects and technical documents. Visit website" width="100%">
+  </picture>
+</a>
