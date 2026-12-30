@@ -23,9 +23,9 @@ SKIP = {"HTML", "CSS", "CMake", "Batchfile", "Dockerfile", "Procfile", "Wolfram 
 
 THEMES = {
     "dark": dict(bg="#0d1117", line="#30363d", fg="#e6edf3", muted="#8b949e", empty="#1c232c",
-                 levels=["#1f4b80", "#2f6fbe", "#4493f8", "#9ecbff"]),
+                 levels=["#1d5538", "#2f7d52", "#63c08c", "#a9e3c3"]),
     "light": dict(bg="#ffffff", line="#d1d9e0", fg="#1f2328", muted="#59636e", empty="#e9eef3",
-                  levels=["#a8d1fb", "#5aa7f2", "#0969da", "#0a3f86"]),
+                  levels=["#a6d9bd", "#5bb386", "#237a4b", "#12452a"]),
 }
 W, H = 1200, 600
 A, B = 16, 8          # half width and half height of an isometric cell
@@ -83,7 +83,7 @@ def render(user, theme):
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" '
         f'aria-label="{calendar["totalContributions"]} contributions in the last year">',
         f'<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="12" fill="{theme["bg"]}" stroke="{theme["line"]}"/>',
-        '<g font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif">',
+        '<g font-family="Consolas, Menlo, monospace">',
     ]
 
     for week, day, count, _ in sorted(cells, key=lambda c: (c[0] + c[1], c[0])):
@@ -103,9 +103,9 @@ def render(user, theme):
              (user["repositories"]["totalCount"], "public repositories"),
              (peak, "contributions on best day")]
     for i, (value, label) in enumerate(stats):
-        x, y = 720 + (i % 2) * 220, 84 + (i // 2) * 92
+        x, y = 704 + (i % 2) * 240, 84 + (i // 2) * 92
         out.append(text(x, y, value, 38, fg, 'font-weight="600"'))
-        out.append(text(x, y + 26, label, 16, muted))
+        out.append(text(x, y + 26, label, 15, muted))
 
     sizes = Counter()
     for repo in user["repositories"]["nodes"]:

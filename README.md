@@ -4,25 +4,23 @@
 </picture>
 
 <p align="center">
-  <a href="https://bryannsss140101.github.io/Technical-Documentation/">Technical Documentation</a> &nbsp;·&nbsp;
+  <a href="https://bryannsss140101.github.io/technical-documentation/">Technical Documentation</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/bryannsss/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://linktr.ee/bryannsss">Contact</a>
 </p>
 
 ## About me
 
-I am a Computer Science student at UTEC and a graduate of TECSUP, where I studied the design and development of video games and simulations. My interest in computer science stemmed from my engagement with video games and simulations, which led me to explore fundamental questions: how a machine manages memory, how an image is formed on a screen, and how a physical phenomenon is translated into a model that a computer can execute.
+I study Computer Science at UTEC. Before that, I graduated from TECSUP in video game and simulation development.
 
-Currently, I work at the intersection of computer science, physics, and mathematics, with a particular focus on scientific computing and computer graphics.
-
-My goal is to build a solid foundation for advanced engineering and scientific research in computational systems.
+Making games led me to the questions I work on now: how a machine manages memory, how an image forms on a screen, and how a physical phenomenon becomes a model that a computer can run. My goal is to take them into engineering and scientific research.
 
 ## Focus
 
-- **Low-level systems:** memory management, data structures, and performance in C++
-- **Graphics programming:** rendering, rasterization, and image processing
-- **Simulation:** physical and mathematical models as interactive software
-- **Artificial intelligence:** neural networks, search algorithms, and the mathematics behind them
+- **Low-level systems:** memory management, [data structures](https://bryannsss140101.github.io/binary-search-tree/) and performance in C++
+- **Computer graphics:** rendering, [rasterization](https://bryannsss140101.github.io/algorithm-dda/) and [image processing](https://bryannsss140101.github.io/photomosaic/)
+- **Simulation:** [physical and mathematical models](https://github.com/Bryannsss140101/optical-rainbow) as interactive software
+- **Artificial intelligence:** [search algorithms](https://bryannsss140101.github.io/tic-tac-toe-minimax/), neural networks and the mathematics behind them
 
 ## Skills
 

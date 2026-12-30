@@ -9,5 +9,5 @@
 <polyline fill="none" stroke="#539bf5" stroke-width="2" points="922.9,55.8 800.7,100.3 868.5,211.2 980.0,300.0"/>
 <polyline fill="none" stroke="#986ee2" stroke-width="2" points="922.9,55.8 800.3,101.4 870.9,211.5 988.8,300.0"/>
 <line x1="1200" y1="55.8" x2="922.9" y2="55.8" stroke="#e6edf3" stroke-width="2.5"/>
-<g font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif"><text x="64" y="122" font-size="46" font-weight="600" fill="#e6edf3">Bryan Ninamango Arroyo</text><rect x="66" y="146" width="56" height="3" fill="#4493f8"/><text x="64" y="188" font-size="22" fill="#e6edf3">Computer Science · Scientific Computing · Unity Developer</text><text x="64" y="220" font-size="18" fill="#8b949e">Computer Graphics · Physical and Mathematical Simulation · AI</text></g>
+<g font-family="Consolas, Menlo, monospace"><text x="64" y="122" font-size="46" font-weight="600" fill="#e6edf3">Bryan Ninamango Arroyo</text><rect x="66" y="146" width="56" height="3" fill="#63c08c"/><text x="64" y="188" font-size="21" fill="#e6edf3">Computer Science · Scientific Computing · Unity Developer</text><text x="64" y="220" font-size="18" fill="#8b949e">Computer Graphics · Physical and Mathematical Simulation · AI</text></g>
 </g><rect x=".5" y=".5" width="1199" height="279" rx="12" fill="none" stroke="#30363d"/></svg>
