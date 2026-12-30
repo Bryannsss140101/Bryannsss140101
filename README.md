@@ -19,7 +19,7 @@ Making games led me to the questions I work on now: how a machine manages memory
 
 - **Low-level systems:** memory management, [data structures](https://bryannsss140101.github.io/binary-search-tree/) and performance in C++
 - **Computer graphics:** rendering, [rasterization](https://bryannsss140101.github.io/algorithm-dda/) and [image processing](https://bryannsss140101.github.io/photomosaic/)
-- **Simulation:** [physical and mathematical models](https://github.com/Bryannsss140101/optical-rainbow) as interactive software
+- **Simulation:** [physical and mathematical models](https://bryannsss140101.github.io/optical-rainbow/) as interactive software
 - **Artificial intelligence:** [search algorithms](https://bryannsss140101.github.io/tic-tac-toe-minimax/), neural networks and the mathematics behind them
 
 ## Skills
