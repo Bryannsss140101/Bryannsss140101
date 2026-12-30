@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://github.com/Bryannsss140101/Bryannsss140101.github.io">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://bryannsss.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://bryannsss140101.github.io/technical-documentation/">Technical Documentation</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/bryannsss/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://linktr.ee/bryannsss">Contact</a>
