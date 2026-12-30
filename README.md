@@ -56,10 +56,12 @@ Making games led me to the questions I work on now: how a machine manages memory
 
 ## Activity
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
   <img src="assets/activity-light.svg" alt="Contributions over the last year in 3D, repository count, and most used programming languages" width="100%">
 </picture>
+</p>
 
 <a href="https://bryannsss.vercel.app/">
   <picture>
