@@ -371,6 +371,7 @@
 <polygon points="930.6,489.7 944.0,496.4 944.0,554.7 930.6,548.0" fill="#478a65"/><polygon points="957.4,489.7 944.0,496.4 944.0,554.7 957.4,548.0" fill="#366a4d"/><polygon points="944.0,483.0 957.4,489.7 944.0,496.4 930.6,489.7" fill="#63c08c"/>
 <polygon points="896.0,549.3 909.4,556.0 896.0,562.7 882.6,556.0" fill="#1c232c"/>
 <polygon points="914.6,535.8 928.0,542.5 928.0,562.7 914.6,556.0" fill="#153d28"/><polygon points="941.4,535.8 928.0,542.5 928.0,562.7 941.4,556.0" fill="#102f1f"/><polygon points="928.0,529.1 941.4,535.8 928.0,542.5 914.6,535.8" fill="#1d5538"/>
+<polygon points="912.0,557.3 925.4,564.0 912.0,570.7 898.6,564.0" fill="#1c232c"/>
 <text x="64.0" y="168.0" font-size="14" fill="#8b949e" text-anchor="end">Jan</text>
 <text x="144.0" y="208.0" font-size="14" fill="#8b949e" text-anchor="end">Feb</text>
 <text x="208.0" y="240.0" font-size="14" fill="#8b949e" text-anchor="end">Mar</text>
